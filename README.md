@@ -1,6 +1,6 @@
-# LuatOS-ESP32-C3-Air101-LCD 开发 Demo 示例
+# ESP32-C3-Air101-LCD 开发 Demo 示例
 
-> ESP32-C3 + Air101-LCD（0.96 英寸 160×80 彩色 LCD）开发板。目录名沿用板卡资料；当前固件是 Arduino + PlatformIO 工程，不是 LuatOS 脚本。
+> ESP32-C3 + Air101-LCD（0.96 英寸 160×80 彩色 LCD）开发板。
 
 本项目是一个开发 demo 示例，用来探索这块 ESP32-C3 + Air101-LCD 开发板的屏幕、按键、WiFi 和网页功能。
 
