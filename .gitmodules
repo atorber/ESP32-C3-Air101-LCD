@@ -1,0 +1,9 @@
+[submodule "reference/Air101-LCD-ESP32-C3"]
+	path = reference/Air101-LCD-ESP32-C3
+	url = https://github.com/smolbun/Air101-LCD-ESP32-C3.git
+[submodule "reference/luatos-esp32c3"]
+	path = reference/luatos-esp32c3
+	url = https://github.com/Mi-Bee-Studio/luatos-esp32c3.git
+[submodule "reference/ESP32C3-air101-lcd-microPython-game"]
+	path = reference/ESP32C3-air101-lcd-microPython-game
+	url = https://github.com/jiujue/ESP32C3-air101-lcd-microPython-game.git
